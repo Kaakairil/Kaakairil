@@ -51,7 +51,7 @@ The four repositories below update automatically based on recent push activity.
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -106,7 +106,7 @@ The four repositories below update automatically based on recent push activity.
 
 ---
 
-## 📊 GitHub Stats
+## Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Kaakairil&show_icons=true&bg_color=FFF9F1&title_color=2B2622&text_color=57534E&icon_color=3D5A3C&border_color=DDD6CC&hide_border=false" alt="stats" />
@@ -118,7 +118,7 @@ The four repositories below update automatically based on recent push activity.
 
 ---
 
-## 📫 Contact
+## Contact
 
 <p align="center">
   <a href="https://www.linkedin.com/in/wildan-akmal-003292294/"><img src="https://img.shields.io/badge/LinkedIn-FFF9F1?style=flat-square&logo=linkedin&logoColor=FFF9F1&labelColor=3D5A3C" alt="LinkedIn" /></a>
