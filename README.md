@@ -79,13 +79,19 @@
   <img src="https://img.shields.io/badge/Matplotlib-FFF9F1?style=flat-square&labelColor=2B2622" alt="Matplotlib" />
 </p>
 
-### Frameworks and tools
+### Frameworks
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-FFF9F1?style=flat-square&logo=react&logoColor=3D5A3C&labelColor=2B2622" alt="React" />
   <img src="https://img.shields.io/badge/Node.js-FFF9F1?style=flat-square&logo=nodedotjs&logoColor=3D5A3C&labelColor=2B2622" alt="Node.js" />
   <img src="https://img.shields.io/badge/Flask-FFF9F1?style=flat-square&logo=flask&logoColor=3D5A3C&labelColor=2B2622" alt="Flask" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-FFF9F1?style=flat-square&logo=tailwindcss&logoColor=3D5A3C&labelColor=2B2622" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/PyTorch-FFF9F1?style=flat-square&logo=pytorch&logoColor=3D5A3C&labelColor=2B2622" alt="PyTorch" />
+</p>
+
+### Tools
+
+<p align="center">
   <img src="https://img.shields.io/badge/Tkinter-FFF9F1?style=flat-square&logo=python&logoColor=3D5A3C&labelColor=2B2622" alt="Tkinter" />
   <img src="https://img.shields.io/badge/MySQL-FFF9F1?style=flat-square&logo=mysql&logoColor=3D5A3C&labelColor=2B2622" alt="MySQL" />
   <img src="https://img.shields.io/badge/Jupyter-FFF9F1?style=flat-square&logo=jupyter&logoColor=3D5A3C&labelColor=2B2622" alt="Jupyter" />
@@ -93,6 +99,13 @@
   <img src="https://img.shields.io/badge/GitHub-FFF9F1?style=flat-square&logo=github&logoColor=3D5A3C&labelColor=2B2622" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS_Code-FFF9F1?style=flat-square&logo=visualstudiocode&logoColor=3D5A3C&labelColor=2B2622" alt="VS Code" />
   <img src="https://img.shields.io/badge/Figma-FFF9F1?style=flat-square&logo=figma&logoColor=3D5A3C&labelColor=2B2622" alt="Figma" />
+</p>
+
+### Business Intelligence
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Tableau-FFF9F1?style=flat-square&logo=tableau&logoColor=3D5A3C&labelColor=2B2622" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Power_BI-FFF9F1?style=flat-square&logo=powerbi&logoColor=3D5A3C&labelColor=2B2622" alt="Power BI" />
 </p>
 
 ---
