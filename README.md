@@ -1,37 +1,29 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:3D5A3C,100:6B8F5E&height=160&section=header&text=Wildan%20Akmal%20Khairillah&fontSize=40&fontColor=FFF9F1&fontAlignY=42&desc=quant%20research%20%C2%B7%20calibration%20%C2%B7%20building%20things&descSize=16&descAlignY=68&descColor=E8DFD3" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:3D5A3C,100:6B8F5E&height=145&section=header&text=Wildan%20Akmal%20Khairillah&fontSize=38&fontColor=FFF9F1&fontAlignY=45&desc=Quantitative%20finance%20%7C%20calibration%20%7C%20software&descSize=15&descAlignY=70&descColor=E8DFD3" alt="Wildan Akmal Khairillah — quantitative finance, calibration, and software" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Serif&weight=500&size=20&pause=1200&color=3D5A3C&center=true&vCenter=true&width=720&lines=Options+pricing+%26+volatility+surfaces;Probability+calibration+under+missing+data;Web+and+desktop+apps+with+Python%2C+PHP+and+JavaScript" alt="typing" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Kaakairil?tab=followers"><img src="https://img.shields.io/github/followers/Kaakairil?style=flat&labelColor=2B2622&color=3D5A3C&label=Followers" alt="followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Kaakairil&style=flat&labelColor=2B2622&color=3D5A3C&label=Profile+views" alt="views" />
+  <a href="https://github.com/Kaakairil?tab=followers"><img src="https://img.shields.io/github/followers/Kaakairil?style=flat&labelColor=2B2622&color=3D5A3C&label=Followers" alt="GitHub followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Kaakairil&style=flat&labelColor=2B2622&color=3D5A3C&label=Profile+views" alt="Profile views" />
 </p>
 
 ---
 
-## 🌿 About
+## About
 
-🎓 Informatics student at Universitas Teknologi Yogyakarta
-📈 Working on quantitative finance: derivatives pricing, volatility, and probability calibration
-🧪 I build projects to answer one question properly, then write down what I found — including what didn't work
-🌐 Also building web apps and desktop tools
-🇮🇩 Saya mahasiswa yang tertarik pada matematika, data, dan pemrograman
+I’m an Informatics student at Universitas Teknologi Yogyakarta, interested in quantitative finance, data, and software development. I work on research projects as well as web and desktop applications.
 
----
+Saya mahasiswa Informatika di Universitas Teknologi Yogyakarta yang tertarik pada keuangan kuantitatif, data, dan pengembangan perangkat lunak.
 
-## 🔬 Current Focus
+## Current work
 
-- **Options pricing and volatility surface (VolSurf):** Black-Scholes, binomial, and Monte Carlo pricers, American implied volatility for SPY, and no-arbitrage checks.
-- **Calibration under missing data (CalibMiss):** how probability forecasts degrade under MCAR and MAR missingness, and whether imputation and calibration recover them.
-- **Decision-making methods:** applying structured decision analysis to real problems.
+- **Options pricing and volatility surfaces:** Black–Scholes, binomial, and Monte Carlo pricing, American implied volatility for SPY, and no-arbitrage checks.
+- **Probability calibration with missing data:** studying how MCAR and MAR missingness affect forecasts, and whether imputation and calibration help.
+- **Decision analysis:** applying structured methods to practical decision-making problems.
 
----
+## Recently pushed projects
 
-## 🚀 Recently Pushed
+The four repositories below update automatically based on recent push activity.
 
 <p align="center">
   <!-- RECENT_PINS:START (auto-refreshed by workflow) -->
@@ -44,7 +36,7 @@
 
 ---
 
-## 🐍 Contribution Snake
+## Contribution activity
 
 <p align="center">
   <picture>
