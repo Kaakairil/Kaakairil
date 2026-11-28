@@ -15,6 +15,10 @@ I’m an Informatics student at Universitas Teknologi Yogyakarta, interested in 
 
 Saya mahasiswa Informatika di Universitas Teknologi Yogyakarta yang tertarik pada keuangan kuantitatif, data, dan pengembangan perangkat lunak.
 
+<p align="center">
+  <img src="dist/research-focus.gif" alt="Terminal-style animation showing my research focus: option pricing and volatility, calibration with missing data, and decision analysis" width="720" />
+</p>
+
 ## Current work
 
 - **Options pricing and volatility surfaces:** Black–Scholes, binomial, and Monte Carlo pricing, American implied volatility for SPY, and no-arbitrage checks.
