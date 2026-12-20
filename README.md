@@ -19,13 +19,7 @@ Saya mahasiswa Informatika di Universitas Teknologi Yogyakarta yang tertarik pad
   <img src="dist/research-focus.gif" alt="Terminal-style animation showing my research focus: option pricing and volatility, calibration with missing data, and decision analysis" width="720" />
 </p>
 
-## Current work
-
-- **Options pricing and volatility surfaces:** Black–Scholes, binomial, and Monte Carlo pricing, American implied volatility for SPY, and no-arbitrage checks.
-- **Probability calibration with missing data:** studying how MCAR and MAR missingness affect forecasts, and whether imputation and calibration help.
-- **Decision analysis:** applying structured methods to practical decision-making problems.
-
-## Recently pushed projects
+## Recently pushed projects & Current work
 
 The four repositories below update automatically based on recent push activity.
 
