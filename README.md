@@ -25,8 +25,8 @@ The four repositories below update automatically based on recent push activity.
 
 <p align="center">
   <!-- RECENT_PINS:START (auto-refreshed by workflow) -->
-  <a href="https://github.com/Kaakairil/Rapids-Rush-Evolve-or-Drown"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaakairil&repo=Rapids-Rush-Evolve-or-Drown&bg_color=FFF9F1&title_color=2B2622&text_color=57534E&icon_color=3D5A3C&border_color=DDD6CC&hide_border=false" alt="Rapids-Rush-Evolve-or-Drown" /></a>
   <a href="https://github.com/Kaakairil/Pricing_and_Volatility_Surface"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaakairil&repo=Pricing_and_Volatility_Surface&bg_color=FFF9F1&title_color=2B2622&text_color=57534E&icon_color=3D5A3C&border_color=DDD6CC&hide_border=false" alt="Pricing_and_Volatility_Surface" /></a>
+  <a href="https://github.com/Kaakairil/rust-disk-cleaner"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaakairil&repo=rust-disk-cleaner&bg_color=FFF9F1&title_color=2B2622&text_color=57534E&icon_color=3D5A3C&border_color=DDD6CC&hide_border=false" alt="rust-disk-cleaner" /></a>
   <a href="https://github.com/Kaakairil/RAG-Cost-Latency-Optimization-Gateway"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaakairil&repo=RAG-Cost-Latency-Optimization-Gateway&bg_color=FFF9F1&title_color=2B2622&text_color=57534E&icon_color=3D5A3C&border_color=DDD6CC&hide_border=false" alt="RAG-Cost-Latency-Optimization-Gateway" /></a>
   <a href="https://github.com/Kaakairil/Web-ecommerce-kopi-BE"><img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaakairil&repo=Web-ecommerce-kopi-BE&bg_color=FFF9F1&title_color=2B2622&text_color=57534E&icon_color=3D5A3C&border_color=DDD6CC&hide_border=false" alt="Web-ecommerce-kopi-BE" /></a>
 <!-- RECENT_PINS:END -->
